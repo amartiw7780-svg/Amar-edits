@@ -1,0 +1,6 @@
+{
+  "name": "Amar Edits",
+  "description": "Multi-functional Android photo editing studio with filters, color adjustments, crop and transform, visual effects, freehand drawing, typography overlays, stickers, frames, and collage maker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Amar Edits</string>
+    <string name="studio_tagline">Darkroom &amp; Collage Studio</string>
+    <string name="action_import_photo">Import Photo</string>
+    <string name="action_take_photo">Camera</string>
+    <string name="action_collage">Collage</string>
+    <string name="section_samples">Studio Samples</string>
+    <string name="section_recent">Recent Creations</string>
+    <string name="empty_recent_title">Your darkroom awaits</string>
+    <string name="empty_recent_subtitle">Import a photo, snap a shot, or start with a sample above to create your first edit.</string>
+    <string name="editor_export">Export</string>
+    <string name="editor_undo">Undo</string>
+    <string name="editor_redo">Redo</string>
+    <string name="editor_compare">Compare original</string>
+    <string name="editor_reset">Reset all edits</string>
+    <string name="editor_back">Navigate back</string>
+    <string name="editor_original_badge">ORIGINAL</string>
+    <string name="export_title">Export Photo</string>
+    <string name="export_save_gallery">Save to Gallery</string>
+    <string name="export_share">Share Photo</string>
+    <string name="export_saved_toast">Saved to Pictures/AmarEdits</string>
+    <string name="export_error_toast">Could not export image</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_message">You have unsaved edits on this photo. Leave without exporting?</string>
+    <string name="discard_confirm">Discard</string>
+    <string name="cancel">Cancel</string>
+    <string name="apply">Apply</string>
+    <string name="done">Done</string>
+    <string name="collage_title">Collage Studio</string>
+    <string name="collage_add_photo">Tap to add photo</string>
+    <string name="collage_open_editor">Edit in Studio</string>
+    <string name="collage_save">Save Collage</string>
+</resources>
